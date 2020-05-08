@@ -1,6 +1,6 @@
 # brennanlazzara React Portfolio
 
-![Screenshot]()
+![Screenshot](public/assets/readMeScreenShot.png)
 
 ## Github pages 
 
@@ -20,6 +20,9 @@ Please make sure to update tests as appropriate.
 
 ## Link
 https://github.com/brennanlazzara/brennanlazzara-react-portfolio
+
+https://brennanlazzara-portfolio.herokuapp.com/
+
 
 ## License
 No License required. These are public pages. 
