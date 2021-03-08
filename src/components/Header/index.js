@@ -37,7 +37,7 @@ function index() {
             
             <li className="nav-item">
             <div >
-            <Link to="../assets/brennanlazzaraResume.pdf" className="nav-link" id="resume" target="_blank" download>Resume</Link>
+            <Link to="../assets/brennanlazzaraResume2021.pdf" className="nav-link" id="resume" target="_blank" download>Resume</Link>
               </div>
             </li>
           </ul>
