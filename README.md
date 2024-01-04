@@ -10,9 +10,11 @@ REACT.JS
 JAVASCRIPT
 
 ## Link
-https://github.com/brennanlazzara/brennanlazzara-react-portfolio
+https://github.com/brennanlazzara/brennanLazzaraReactPortfolio
 
-https://brennanlazzara-portfolio.herokuapp.com/
+
+<!-- CHANGE HEROKU APPS NAME !!!
+https://brennanlazzara-portfolio.herokuapp.com/ -->
 
 
 ## License
