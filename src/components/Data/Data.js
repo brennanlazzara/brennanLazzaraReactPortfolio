@@ -1,3 +1,5 @@
+// UPDATE ALL PROJECT LINKS
+
 const data = {
   properties: [
     {
@@ -29,7 +31,7 @@ const data = {
       picture: "https://media.giphy.com/media/U2S8YrlEWxuyeTMV0P/giphy.gif",
       about:
         "HTML CSS/BOOTSTRAP JAVASCRIPT JQUERY NODE.JS EXPRESS MYSQL2 SEQUELIZE",
-      githubLink: "https://github.com/brennanlazzara/project2",
+      githubLink: "https://github.com/brennanlazzara/ZeldasCutThroatKitchen",
       projectLink: "https://zelda-cut-throat-kitchen.herokuapp.com/",
     },
     {
@@ -40,10 +42,9 @@ const data = {
       picture: "https://media.giphy.com/media/ZA6BQajWQV6y8HYQgn/giphy.gif",
       about:
         "HTML CSS - BULMA JAVASCRIPT JQUERY API (SKYSCANNER, OPEN WEATHER)",
-      githubLink: "https://github.com/brennanlazzara/project_1",
-      projectLink: "https://brennanlazzara.github.io/project_1/",
+      githubLink: "https://github.com/brennanlazzara/TrustafariansWorldWide",
+      projectLink: "", // " NEEDS HEROKU LINK",
     },
-
     {
       // MVC Burger Resturaunt
       _id: "593e92973d4d15eedb129aee",
@@ -62,7 +63,7 @@ const data = {
       title: "EMPLOYEE TRACKER",
       picture: "https://media.giphy.com/media/kDx2eO0DkaYnP1uPD5/giphy.gif",
       about: "HTML CSS/BOOTSTRAP JAVASCRIPT JQUERY NODE.JS",
-      githubLink: "https://github.com/brennanlazzara/OOP",
+      githubLink: "https://github.com/brennanlazzara/employeeTracker",
       projectLink: "",
     },
     {
@@ -72,7 +73,7 @@ const data = {
       title: "LinkedIn",
       picture: "assets/linkedInScreenShot.png",
       projectLink:
-        "https://www.linkedin.com/in/brennan-predmor%C3%A9-132306195/",
+        "https://www.linkedin.com/in/brennan-lazzara/",
     },
     {
       // GITHUB
@@ -80,7 +81,7 @@ const data = {
       index: 7,
       title: "Github",
       picture: "assets/githubScreenShot.png",
-      projectLink: "https://github.com/brennanlazzara",
+      projectLink: "https://github.com/Brennanlazzara",
     },
   ],
 };
